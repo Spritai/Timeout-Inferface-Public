@@ -25,4 +25,6 @@
 3. **Interface fixe**  
    - La fenêtre n’est pas redimensionnable, pour éviter des problèmes d’affichage.
 
----
+## IMG
+
+<img width="375" height="270" alt="image" src="https://github.com/user-attachments/assets/3b4ac900-ee9d-4866-83bf-3571eb37914c" />
